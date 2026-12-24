@@ -1,0 +1,6 @@
+{
+  "name": "UniMaster AI",
+  "description": "AI study companion for university students with an academic tutor, lecture PDF analyzer, smart exam generator, performance analytics, and revision planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

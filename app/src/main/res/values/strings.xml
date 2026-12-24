@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">UniMaster AI</string>
+    <string name="app_tagline">Experimental Study Companion</string>
+    <string name="offline_banner_text">Offline mode: Saved notes, quiz history &amp; revision tasks remain available. AI features need internet.</string>
+    <string name="prototype_auth_notice">Local Profile Mode: Your profile, lecture PDFs, quizzes, and revision plan are saved on this device.</string>
+    <string name="enter_workspace">Enter Study Workspace</string>
+    <string name="upload_lecture_pdf">Upload Lecture PDF</string>
+    <string name="build_revision_plan">Build Revision Plan</string>
+    <string name="practice_weak_topics">Practice Weak Topics</string>
+    <string name="submit_answers">Submit Answers</string>
+</resources>
